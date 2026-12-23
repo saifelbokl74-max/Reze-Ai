@@ -55,7 +55,7 @@ let handler = async (m, { conn, text, command }) => {
     const config = {
       method: "GET",
       url: logoUrl,
-      responseType: "arraybuffer",
+      responseType: "arraybuffer" as const,
       headers: {
         "User-Agent":
           "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.7204.179 Safari/537.36",
